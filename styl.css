@@ -1,0 +1,78 @@
+* {
+    font-family: Garamond, serif;
+    color: white;
+}
+
+header {
+    background-color: indigo;
+    text-align: center;
+    padding: 2px;
+}
+
+main {
+    display: flex;
+}
+
+.left, .right {
+    background-color: indigo;
+    height: 600px;
+}
+
+.center {
+    background-color: black;
+    height: 600px;
+    overflow: scroll;
+}
+
+@media screen and (min-width: 800px) {
+    section.left {
+        width: 20%;
+        float: left;
+    }
+
+    section.center {
+        width: 60%;
+        float: left;
+    }
+
+    section.right {
+        width: 20%;
+        float: left;
+    }
+}
+
+@media screen and (max-width: 799px) {
+    section.left,
+    section.center,
+    section.right {
+        width: 100%;
+        float: none;
+        display: block;
+    }
+}
+
+footer {
+    background-color: indigo;
+    height: 150px;
+}
+
+.punkt {
+    background-color: tomato;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+li {
+    padding: 5px;
+}
+
+.gry{
+    float: left;
+    text-align: center;
+    padding: 3px;
+}
+
+input {
+    margin: 10px;
+    color: indigo;
+}

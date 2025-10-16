@@ -1,0 +1,8 @@
+Kwerenda 1:
+SELECT id, nazwa, zdjecie from gry;
+Kwerenda 2:
+Select nazwa, LEFT(opis, 100), punkty, cena from gry where id='1';
+Kwerenda 3: 
+SELECT nazwa, punkty from gry order by punkty DESC limit 5;
+Kwerenda 4:
+INSERT INTO `gry`(`id`, `nazwa`, `opis`, `punkty`, `cena`, `zdjecie`) VALUES ('','Zamczysko','Na odludziu stoi opuszczone zamczysko, w ktуrym znajduje siк skarb strzeїony przez zіowrogie demony i duchy','200','50 zi','zamczysko.jpg');
